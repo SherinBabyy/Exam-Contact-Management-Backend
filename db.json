@@ -1,10 +1,29 @@
 {
   "contacts": [
     {
-      "name": "Sherin",
-      "relation": "myself",
-      "phone": "123456789",
-      "id": 1
+      "id": 1,
+      "name": "Irin",
+      "relation": "Sister",
+      "phone": "0123456789",
+      "email": "irin@gmail.com",
+      "address": "Angamaly,Kerala"
+    },
+    {
+      "id": 2,
+      "name": "Twinkle",
+      "relation": "Friend",
+      "phone": "9633300096",
+      "email": "twinkle@gmail.com",
+      "address": "Angamaly,Kerala"
+    },
+    {
+      "id": 3,
+      "name": "Maria",
+      "relation": "Collegue",
+      "phone": "7755443322",
+      "email": "maria@gmail.com",
+      "address": "Angamaly,Kerala"
     }
+
   ]
 }
